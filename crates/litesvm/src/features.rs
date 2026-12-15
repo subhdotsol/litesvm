@@ -1,7 +1,7 @@
 use solana_address::Address;
 
 /// Feature gates currently activated on Solana mainnet-beta, paired with their
-/// activation slot, sourced from the cluster on 2026-09-27.
+/// activation slot, sourced from the cluster on 2026-12-15.
 pub const MAINNET_ACTIVE_FEATURES: &[(Address, u64)] = &[
     (agave_feature_set::deprecate_rewards_sysvar::ID, 55728001),
     (agave_feature_set::pico_inflation::ID, 57456000),
@@ -422,6 +422,14 @@ pub const MAINNET_ACTIVE_FEATURES: &[(Address, u64)] = &[
         429840000,
     ),
     (
+        agave_feature_set::virtual_address_space_adjustments::ID,
+        473472000,
+    ),
+    (
+        agave_feature_set::account_data_direct_mapping::ID,
+        473904000,
+    ),
+    (
         agave_feature_set::add_set_tx_loaded_accounts_data_size_instruction::ID,
         231984004,
     ),
@@ -580,6 +588,10 @@ pub const MAINNET_ACTIVE_FEATURES: &[(Address, u64)] = &[
         428976000,
     ),
     (
+        agave_feature_set::disable_sbpf_v0_v1_v2_deployment::ID,
+        479952000,
+    ),
+    (
         agave_feature_set::remove_accounts_executable_flag_checks::ID,
         350352004,
     ),
@@ -636,6 +648,7 @@ pub const MAINNET_ACTIVE_FEATURES: &[(Address, u64)] = &[
         agave_feature_set::formalize_loaded_transaction_data_size::ID,
         381888000,
     ),
+    (agave_feature_set::alpenglow::ID, 459648000),
     (
         agave_feature_set::disable_zk_elgamal_proof_program::ID,
         347760000,
@@ -711,6 +724,10 @@ pub const MAINNET_ACTIVE_FEATURES: &[(Address, u64)] = &[
         446256000,
     ),
     (
+        agave_feature_set::set_lamports_per_byte_to_2575::ID,
+        479520000,
+    ),
+    (
         agave_feature_set::remove_simple_vote_from_cost_model::ID,
         423792000,
     ),
@@ -722,6 +739,10 @@ pub const MAINNET_ACTIVE_FEATURES: &[(Address, u64)] = &[
     ),
     (agave_feature_set::validator_admission_ticket::ID, 434592000),
     (
+        agave_feature_set::direct_account_pointers_in_program_input::ID,
+        476064000,
+    ),
+    (
         agave_feature_set::loader_v3_minimum_extend_program_size::ID,
         432864000,
     ),
@@ -729,6 +750,7 @@ pub const MAINNET_ACTIVE_FEATURES: &[(Address, u64)] = &[
         agave_feature_set::upgrade_bpf_stake_program_to_v5::ID,
         427248000,
     ),
+    (agave_feature_set::enable_sha512_syscall::ID, 476496000),
     (
         agave_feature_set::relax_post_exec_min_balance_check::ID,
         443664000,
@@ -741,6 +763,7 @@ pub const MAINNET_ACTIVE_FEATURES: &[(Address, u64)] = &[
     (agave_feature_set::reduce_slot_time_to_350ms::ID, 440208000),
     (agave_feature_set::reduce_slot_time_to_300ms::ID, 441936000),
     (agave_feature_set::reduce_slot_time_to_250ms::ID, 447552000),
+    (agave_feature_set::reduce_slot_time_to_200ms::ID, 454464000),
     (
         agave_feature_set::upgrade_bpf_stake_program_to_v5_1::ID,
         443232000,
